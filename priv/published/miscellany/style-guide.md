@@ -6,7 +6,10 @@ pageTitle: Style Guide
 Style Guide
 ===========
 
+
+
 ---
+
 - [Affect/Effect](#affect-effect)
 - [Center/Centre](#center-centre)
 - [E.g./I.e.](#e-g-i-e)
@@ -15,6 +18,7 @@ Style Guide
 - [Shortcuts](#shortcuts)
 - [Theater/Theatre](#theater-theatre)
 - [Title Capitalization](#title-capitalization)
+
 ---
 
 
