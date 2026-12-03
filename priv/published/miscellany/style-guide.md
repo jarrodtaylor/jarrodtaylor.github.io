@@ -72,8 +72,8 @@ Encode pages as UTF–8 to use these characters directly; no need for HTML decim
 
 ```<meta charset="utf-8">```
 
-|          |                    |                      |
-| :------: | ------------------ | -------------------- |
+|  Mark    |                    |  Shortcut            |
+| :------: | ------------------ | :------------------- |
 | ’ &nbsp; | Apostrophe         | `Option + Shift + ]` |
 | – &nbsp; | En-dash            | `Option + -`         |
 |	—	&nbsp; | Em-dash            | `Option + Shift + -` |
