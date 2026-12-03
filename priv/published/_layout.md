@@ -9,7 +9,7 @@ pageClass: ""
     <meta charset="utf-8">
     <meta name="description" content="jarrodtaylor.me">
     <meta name="keywords" content="Jarrod Taylor">
-    <meta name="viewport" content="width=600, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="apple-touch-icon" href="/@/images/touch-icon.png">
     <link rel="icon" sizes="192x192" href="/@/images/touch-icon.png">
     <link rel="icon" type="image/x-icon" href="/@/images/favicon.ico">
