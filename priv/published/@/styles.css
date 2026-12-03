@@ -40,6 +40,8 @@
   src: url("/@/fonts/500i.woff2");
 }
 
+::selection {background: #3A99A667}
+
 * {
   font-family: text, monospace;
   font-size: 12px;
@@ -49,6 +51,7 @@
 }
 
 a {
+  background: #73AEE912;
   color: #73AEE9;
   font-weight: 400;
 
@@ -76,11 +79,14 @@ body {
 }
 
 code {
+  background: #B477CE12;
   color: #B477CE;
   font-weight: 400;
 }
 
-footer {margin-top: 3rem}
+footer {
+  margin-top: 3rem;
+}
 
 h1 {
   font-weight: 500;
@@ -89,6 +95,7 @@ h1 {
 }
 
 h2 {
+  background: #96CE6E12;
   color: #96CE6E;
   font-weight: 500;
   margin: 2rem 0 1rem 0;
@@ -102,6 +109,7 @@ h3 {
 
 header {
   h1 {
+    background: #3A99A612;
     color: #3A99A6;
     display: inline-block;
     margin-top: 0;
@@ -124,9 +132,13 @@ p.hr {
   overflow: hidden;
 }
 
-strong {font-weight: 500}
+strong {
+  background: #C7CCD512;
+  font-weight: 500;
+}
 
 strong em {
+  background: #DEC18212;
   color: #DEC182;
   font-weight: 400;
   font-style: normal;
