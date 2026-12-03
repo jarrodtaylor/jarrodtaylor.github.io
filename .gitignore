@@ -1,0 +1,10 @@
+.DS_Store
+/.elixir_ls/
+/_build/
+/deps/
+/tmp/
+erl_crash.dump
+*.ez
+site-*.tar
+/priv/drafts/_*
+.tool-versions
