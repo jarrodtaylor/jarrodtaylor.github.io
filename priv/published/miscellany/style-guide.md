@@ -34,29 +34,29 @@ Use an ellipsis to indicate unstated words, omitted text, or intentional silence
 
 Use leading and trailing spaces without punctuation.
 
-> I never drink wine …
+> _I never drink wine …_
 
 Quotation marks omit the trailing space.
 
-> “I never drink wine …”
+> _“I never drink wine …”_
 
 Other punctuation marks omit both spaces.
 
-> I never drink wine…!
+> _I never drink wine…!_
 
 ### Omitted Text
 
 Use surrounding brackets when condensing a quote.
 
-> Frankly […] I don't give a damn.
+> _Frankly […] I don't give a damn._
 
 ### Intentional Silence
 
 Use an ellipsis as its own line to indicate intentional silence.
 
-> Where shall I go? What shall I do?<br>
-> …<br>
-> Frankly, my dear, I don't give a damn.
+> _Where shall I go? What shall I do?_<br>
+> _…_<br>
+> _Frankly, my dear, I don't give a damn._
 
 <h2 id="emphasis">Emphasis</h2>
 
