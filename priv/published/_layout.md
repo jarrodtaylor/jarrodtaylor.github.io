@@ -41,7 +41,10 @@ pageClass: ""
       <p class="hr">
         ================================================================================
       </p>
-      <p>[<a href="mailto:email@jarrodtaylor.me">email@jarrodtaylor.me</a>]</p>
+      <p>
+        [<a href="mailto:email@jarrodtaylor.me">email@jarrodtaylor.me</a>]
+        [<a href="https://github.com/jarrodtaylor/jarrodtaylor.github.io">View Source</a>]
+      </p>
     </footer>
   </body>
 </html>

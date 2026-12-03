@@ -71,7 +71,6 @@ code {
 }
 footer {
   margin-top: 3rem;
-  text-align: right;
 }
 h1 {
   font-weight: 500;
@@ -102,7 +101,7 @@ header {
 hr {
   border: none;
   border-top: 1px dashed #585E6A;
-  margin: 0 0 1rem 0;
+  margin: 2rem 0;
 }
 p {
   margin: 0 0 1rem 0;
