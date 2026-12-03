@@ -1,5 +1,6 @@
 ---
 pageTitle: "jarrodtaylor.me: README"
+pageClass: ""
 ---
 
 <!DOCTYPE html>
@@ -23,15 +24,24 @@ pageTitle: "jarrodtaylor.me: README"
     <script src={Site.cache_path("/@/defer.js")} defer></script>
     <title>{@pageTitle}</title>
   </head>
-  <body>
+  <body class={@pageClass}>
     <header>
-      jarrodtaylor.me
-      ================================================================================
+      <h1>jarrodtaylor.me</h1>
+      <nav>
+        [<a href="/">README</a>]
+      </nav>
+      <p class="hr">
+        ================================================================================
+      </p>
     </header>
     <main>
       {Site.render @inner_content}
     </main>
     <footer>
+      <p class="hr">
+        ================================================================================
+      </p>
+      <p>[<a href="mailto:email@jarrodtaylor.me">email@jarrodtaylor.me</a>]</p>
     </footer>
   </body>
 </html>

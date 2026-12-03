@@ -44,21 +44,107 @@
   font-family: text, monospace;
   font-size: 12px;
   font-size: clamp(12px, 1vw, 1.5rem);
+  font-weight: 300;
   line-height: calc(1em + 0.5rem);
+}
+
+a {
+  color: #73AEE9;
+  font-weight: 400;
+
+  &:hover {
+    color: #111317;
+    background: #73AEE9;
+    font-weight: 500;
+    text-decoration: none;
+  }
+}
+
+blockquote {
+  border-left: 1px dashed #585E6A;
+  font-weight: 400;
+  margin: 0 0 1rem 1rem;
+  padding: 0 1rem;
 }
 
 body {
   background: #111317;
   color: #C7CCD5;
   margin: 3rem auto;
+  padding: 0 1rem;
   width: 48rem;
+}
+
+code {
+  color: #B477CE;
+  font-weight: 400;
+}
+
+footer {
+  margin-top: 3rem;
+  text-align: right;
 }
 
 h1 {
   font-weight: 500;
   margin: 2rem 0 1rem 0;
+  text-transform: uppercase;
 }
 
-p {
+h2 {
+  color: #96CE6E;
+  font-weight: 500;
+  margin: 2rem 0 1rem 0;
+}
+
+h3 {
+  /*color: #B477CE;*/
+  font-weight: 500;
+  margin: 2rem 0 1rem 0;
+  text-transform: uppercase;
+}
+
+header {
+  h1 {
+    color: #3A99A6;
+    display: inline-block;
+    margin-top: 0;
+    text-transform: none;
+  }
+
+  nav {float: right}
+}
+
+hr {
+  border: none;
+  border-top: 1px dashed #585E6A;
   margin: 0 0 1rem 0;
+}
+
+p {margin: 0 0 1rem 0}
+
+p.hr {color: #585E6A}
+
+strong {font-weight: 500}
+
+strong em {
+  color: #DEC182;
+  font-weight: 400;
+  font-style: normal;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+ul {
+  margin: 0 0 1rem 0;
+  padding-left: 2rem;
+
+  li {margin: 0 0 0.5rem 0}
+}
+
+body.readme {
+  header nav {display: none}
 }

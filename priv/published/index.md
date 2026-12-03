@@ -1,19 +1,24 @@
 ---
 layout: _layout.md
+pageClass: readme
 ---
 
-Index
-=====
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-culpa qui officia deserunt mollit anim id est laborum.
+README
+======
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-culpa qui officia deserunt mollit anim id est laborum.
+Projects
+--------
+- [We Ship Software](https://weshipsoftware.com)<br>
+  The small-batch internet studio where I ship software with [Richard](https://richard.is).
+
+Collaborations
+--------------
+- [Degenerate Baker](https://degeneratebaker.com)<br>
+  Wickedly sweet custom bakes.
+- [Scaring with Sammy](https://scaringwithsammy.com/)<br>
+  Bite-sized scare acting lessons.
+
+
+Miscellany
+----------
+- [Style Guide](/miscellany/style-guide)
