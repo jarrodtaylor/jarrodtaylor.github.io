@@ -14,7 +14,7 @@ Style Guide
 - [Emphasis](#emphasis)
 - [Shortcuts](#shortcuts)
 - [Theater/Theatre](#theater-theatre)
-- [Title Capitalisation](#title-capitalisation)
+- [Title Capitalization](#title-capitalization)
 ---
 
 
@@ -110,7 +110,7 @@ Use **theater** when speaking to Americans, otherwise use **theatre**.
 
 
 
-<h2 id="title-capitalisation">Title Capitalisation</h2>
+<h2 id="title-capitalization">Title Capitalization</h2>
 
 Always capitalize the first and last words.
 
